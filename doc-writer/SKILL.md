@@ -44,6 +44,8 @@ more than one purpose. These are starting points, not an exhaustive taxonomy.
 
 Use the shared guidance for other document types. For example, a runbook should
 help an operator recognize the trigger, diagnose, mitigate, and verify recovery.
+For a technical RFC, use decision guidance for the choice and design guidance
+for the mechanism reviewers need to evaluate.
 Follow the user's format and useful existing conventions. Choose headings,
 order, length, and level of detail for the audience and task; references do not
 require a fixed layout or a section for every suggested topic.
@@ -124,6 +126,8 @@ For Confluence tables:
 
 - Keep each page's purpose clear. Link to the owning requirements, design,
   decision record, or work plan rather than duplicating material that will drift.
+- Carry a concrete example across related pages when it helps readers connect
+  the problem, the design, and its outcome.
 - Reuse the suite's existing place for tracking actions and status. Do not
   create a work log merely to satisfy a document convention.
 - If the user marks that work log or another page as manually owned, treat it as
@@ -151,21 +155,14 @@ For Confluence tables:
 
 ## Visuals
 
-Design documents include explanatory diagrams or images that show the solution.
-For other documents, add visuals when they improve understanding, such as
-architecture, request or data flow, sequence, lifecycle, rollback, or an option
-comparison. Skip decorative images. Use the same terms in labels as in the text.
-
-- Diagrams: write Mermaid. In Markdown, use a fenced `mermaid` block. In
-  Confluence, publish through the site's Mermaid macro as described in
-  [references/confluence-visuals.md](references/confluence-visuals.md).
-- Illustrations and mockups: use the image generation tool only when the user
-  asks for images in the request. Keep text out of generated images and put
-  labels in the caption.
-- Screenshots and charts: use files the user provides, or render charts from
-  the data with code. Do not draw data charts with image generation.
-- Attach and embed image files in Confluence as described in the same
-  reference.
+Include explanatory visuals in design docs. In high-level designs and system
+explanations, use a simple image or whiteboard view to show the main components
+and how they connect. Number the main flow when it helps readers follow it.
+For technical RFCs, proposals, and related docs, use a visual when it clarifies
+a choice, mechanism, or target state. Use [technical visuals](references/technical-visuals.md)
+to choose between an image, an editable whiteboard, and Mermaid, and
+[Confluence visuals](references/confluence-visuals.md) to embed the result.
+Always embed a whiteboard you create for a Confluence document in that document.
 
 ## Style And Links
 

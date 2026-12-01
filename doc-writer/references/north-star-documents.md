@@ -7,8 +7,8 @@ Choose the depth and narrative for the audience.
 ## Make The Vision Concrete
 
 - Connect the future state to the problem or opportunity it addresses. Describe
-  the outcomes readers should care about, using scenarios, examples, or visuals
-  where they make the vision easier to understand.
+  the outcomes readers should care about. A [target-state picture](technical-visuals.md)
+  or a concrete scenario can show how the major capabilities work together.
 - Explain how the major capabilities fit together and the boundaries that keep
   the vision coherent. Link to detailed designs and requirements rather than
   turning the vision into a full implementation specification.

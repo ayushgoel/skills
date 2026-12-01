@@ -12,8 +12,7 @@ and existing document determine the section order.
 - Distinguish fixed constraints from negotiable choices. Non-goals should name
   plausible capabilities intentionally excluded from scope.
 - Explain component responsibilities and the important paths through the system.
-  Use flows or sequences when order matters, component views when boundaries
-  matter, and state models when lifecycle behavior matters.
+  A representative scenario can connect separate views of the same design.
 - Make guarantees, assumptions, and scope boundaries explicit. Address ownership,
   tenancy, authentication, data handling, and security where they shape behavior.
 - Include contracts, schemas, or worked examples when a reviewer needs them to
@@ -25,16 +24,12 @@ and existing document determine the section order.
 
 ## Show The Solution
 
-- Include explanatory diagrams or images as part of the design. Choose the views
-  the problem needs, such as system context, architecture, data flow, sequence,
-  lifecycle, or an interface mockup. Use enough views to explain the solution
-  without imposing a fixed number or requiring every diagram type.
-- Make the important relationships, boundaries, or behavior visible and explain
-  how the visual supports the solution. Keep labels and examples consistent with
-  the surrounding text.
-- Produce the actual visuals in the document's destination, using the shared
-  visual guidance. Do not leave image placeholders or just describe diagrams
-  that should be added later. Check that the visuals render and remain legible.
+- Include rendered visuals that explain how the design solves the problem.
+  Use the [visual guidance](technical-visuals.md) to choose the views the design
+  needs. A high-level view can orient readers before a focused view shows a
+  consequential flow, boundary, or state change.
+- Place each figure beside the mechanism it explains. Carry through the same
+  labels and example, and keep exact behavior and guarantees in the text.
 
 ## Make The Design Reviewable
 

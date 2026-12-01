@@ -4,10 +4,21 @@ Use this reference to publish diagrams and images to Confluence with `twg`.
 Author the page body with `--format html` and load
 `twg confluence content body-formats html` before writing.
 
+## Whiteboard Views
+
+For a block diagram that readers will edit, use a Confluence whiteboard with
+editable shapes, labels, and connectors. Reuse a suitable board when one
+already exists. Always add a native whiteboard embed to the document when you
+create a board for it. Follow the inline whiteboard workflow when the HTML
+helper offers it. For a separate editable board, read
+`twg confluence content body-formats --content-type whiteboard` and follow its
+SVG authoring guidance before adding the native embed with the page helper.
+
 ## Mermaid Diagrams
 
-Confluence renders a Mermaid code block as plain text. Publish diagrams through
-a Mermaid app macro installed on the site.
+In Confluence, use a supported Mermaid app macro for a live diagram. When a
+suitable macro is unavailable, render the diagram to an image, embed it, and
+keep its editable source available.
 
 ### Find The Macro
 
@@ -69,12 +80,15 @@ For a different app, follow the parameter shape of the copied block instead.
 
 Choose image width for legibility in the page layout. Dense diagrams may need
 more width than small screenshots; preserve useful existing sizing and check
-that labels remain readable.
+that labels remain readable. Describe the figure's meaning in alt text. When
+you embed a rendered diagram, keep its editable source accessible from the page
+or its owning repository so later edits can update the picture with the design.
 
 ## Verify
 
 1. Re-fetch the page with `--format html --body-only`.
-2. Confirm each diagram macro kept its extension key, each index points at its
-   own source block, and each image has a media node with the expected `fileId`.
-3. The API cannot show rendered output. The first time a macro pattern is used
-   on a site, ask the user to confirm the diagram renders.
+2. Check that each native whiteboard embed opens the intended board, each
+   Mermaid macro points to its own source, and each image has the expected media
+   node, alt text, and caption where supplied.
+3. Inspect the displayed page when a supported view is available. When only
+   the body is available, distinguish verified embeds from browser rendering.

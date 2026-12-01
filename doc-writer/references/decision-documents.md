@@ -25,6 +25,9 @@ what the options mean, and what would justify the choice.
   remaining uncertainty. State what evidence could change the recommendation.
 - Separate an interim delivery choice from the target state. Explain the
   consequences of deferring work and the path forward where known.
+- In a technical RFC or proposal, use a [simple visual](technical-visuals.md)
+  when a reader needs to see how a path or boundary changes. Compare alternatives
+  at the same level of detail and keep the evidence and tradeoffs in the text.
 - Include objections or open questions when they affect the choice. Link to
   detailed build contracts rather than making the decision page own them too.
 - If the choice is already made and the task is to preserve its rationale, use

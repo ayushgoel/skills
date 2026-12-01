@@ -18,7 +18,8 @@ guidance when the page establishes project constraints or presents its vision.
 - Keep inventories and execution tracking elsewhere when they distract from
   direction. A compact index can help an entry page guide readers without
   copying the underlying documents.
-- A short explanation, diagram, FAQ, or spoken script may help, but multiple
-  versions and prescribed speaking lengths are not required.
+- Use a [simple visual](technical-visuals.md) when readers need to see the main
+  components and how they connect. Choose another form, such as an FAQ or short
+  explanation, when it answers their questions more directly.
 - Source baselines, targets, and effort claims. Make proposals and unresolved
   alignments visible without allowing them to overwhelm the explanation.
